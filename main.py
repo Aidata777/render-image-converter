@@ -7,7 +7,7 @@ from datetime import datetime
 from github import Github
 import os
 
-app = FastAPI()
+app = FastAPI(telemetry={"logs": False})
 
 app.add_middleware(
     CORSMiddleware,
